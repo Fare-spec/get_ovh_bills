@@ -41,7 +41,7 @@ SMTP_PORT
 EMAIL_TO
 YEAR
 ```
-
+Installation
 ```bash
 git clone git@github.com:Fare-spec/get_ovh_bills.git
 cd get_ovh_bills
