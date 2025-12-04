@@ -17,10 +17,10 @@ import time as tm
 def init():
     global logger
     # --- Configuration du logging ---
-    logging.addLevelName(logging.DEBUG, APP_ENV + "|" + "DÉBOGAGE")
-    logging.addLevelName(logging.INFO, APP_ENV + "|" + "INFO")
-    logging.addLevelName(logging.WARNING, APP_ENV + "|" + "AVERTISSEMENT")
-    logging.addLevelName(logging.ERROR, APP_ENV + "|" + "ERREUR")
+    logging.addLevelName(logging.DEBUG, APP_ENV + " | " + "DÉBOGAGE")
+    logging.addLevelName(logging.INFO, APP_ENV + " | " + "INFO")
+    logging.addLevelName(logging.WARNING, APP_ENV + " | " + "AVERTISSEMENT")
+    logging.addLevelName(logging.ERROR, APP_ENV + " | " + "ERREUR")
 
     os.makedirs(PATH_LOG, exist_ok=True)
     logger = logging.getLogger(os.path.join(PATH_LOG, "ovh"))
