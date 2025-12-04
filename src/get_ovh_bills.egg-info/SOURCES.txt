@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+src/fetcher.py
+src/mail.py
+src/main.py
+src/get_ovh_bills.egg-info/PKG-INFO
+src/get_ovh_bills.egg-info/SOURCES.txt
+src/get_ovh_bills.egg-info/dependency_links.txt
+src/get_ovh_bills.egg-info/requires.txt
+src/get_ovh_bills.egg-info/top_level.txt

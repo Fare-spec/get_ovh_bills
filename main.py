@@ -141,7 +141,7 @@ def indexer(ids: list[str]) -> list[str]:
     conn = get_conn()
     logger.info("Indexation des factures pour l'année %s", YEAR)
 
-    target_dir = os.path.join(PATH_OVH, str(YEAR))
+    target_dir = os.path.join(PATH_OVH, "ovh" + str(YEAR))
     try:
         ids_already_in = {fn for fn in os.listdir(target_dir) if fn.endswith(".pdf")}
     except FileNotFoundError:
